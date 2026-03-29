@@ -2,9 +2,7 @@ const mongoose = require("mongoose");
 
 const databaseConnection = async () => {
   mongoose
-    .connect(
-      "mongodb+srv://keyurgandhi1011:Keyur%402000@cluster0.p86xvzs.mongodb.net/",
-    )
+    .connect(process.env.MONGO_URI)
     .then(() => {
       console.log("Database connected");
     })
